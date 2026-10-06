@@ -12,12 +12,12 @@ Les home cinéma sont généralement des appareils monobloc (le son spatial est 
 
 # Besoins
 
-Un appareil *unique* capable d'avoir en entrée un grand nombre d'appareils différents, comme un micro, un Ipod, un lecteur vinyle, une TV.
+- Un appareil *unique* capable d'avoir en entrée un grand nombre d'appareils différents, comme un micro, un Ipod, un lecteur vinyle, une TV.
 
-Minimum un standard de surround sound 5.1, soit un haut-parleur centre, gauche, droite, arrière gauche, arrière droite et une basse (le .1)
+- Minimum un standard de surround sound 5.1, soit un haut-parleur centre, gauche, droite, arrière gauche, arrière droite et une basse (le .1)
 
-Une transmissions sans-fils de l'entrée audio vers les haut-parleurs.
+- Une transmissions sans-fils de l'entrée audio vers les haut-parleurs.
 
-Une qualité audio la plus haute possible.
+- Une qualité audio la plus haute possible.
 
-Si possible un prix abordable comparé à ceux du marché.
+- Si possible un prix abordable comparé à ceux du marché.

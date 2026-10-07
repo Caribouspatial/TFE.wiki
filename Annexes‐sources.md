@@ -6,7 +6,7 @@
 
 ## images
 
-## inspiration estétiques
+## inspiration esthétiques
 
 (https://www.pinterest.com/pin/567946203030625414/)
 

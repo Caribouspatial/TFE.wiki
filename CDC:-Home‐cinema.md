@@ -19,5 +19,4 @@ Un appareil *unique* capable d'avoir en entrée un grand nombre d'appareils diff
 
 # Contraintes
 
-L'appareil et ses modules doivent pouvoir s'agencer selon un standard de "surround sound" de minimum 5.1, soit un haut-parleur centre, gauche, droite, arrière gauche, arrière droite et une basse (le .1). Avoir une qualité audio finale de la qualité la plus haute possible. Les modules de haut parleur doivent avoir une capacité de batterie suffisante pour visionner plusieur long mettrage sans recharge.
-
+L'appareil et ses modules doivent pouvoir s'agencer selon un standard de "surround sound" de minimum 5.1, soit un haut-parleur centre, gauche, droite, arrière gauche, arrière droite et une basse/subwoofer (le .1). Avoir une qualité audio finale de la qualité la plus haute possible. Les modules de haut parleur doivent avoir une capacité de batterie suffisante pour visionner plusieurs long métrage sans recharge.

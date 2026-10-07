@@ -1,6 +1,6 @@
 # Remerciements
 
-Un tout grand merci à toutes les personnes qui mon conseillée, guidée et relu mon travail et plus particulièrement à:
+### **Un tout grand merci à toutes les personnes qui mon conseillée, guidée et relu mon travail et plus particulièrement à:**
 
 Yves Bradfer pour m'avoir légué sont temps et d'avoir bien voulu joué le jeu du client.
 

@@ -9,7 +9,7 @@ Ils s'agit de Yves Bradfer, Ingénieur son indépendant et professeur à l'Insti
 # Contexte
 
 Ma question d'introduction à mon TFE était de l'ordre de: 
-_"Si vous deviez installer chez vous ou chez un client un appareil de ce type (c.à.d: home-cinema modulaire, sans fils à entrées multiples) quelles seraient les fonctionnalités ou qualités attendues et celles à éviter"_
+_"Si vous deviez installer chez vous ou chez un client un appareil de ce type (c.à.d: home-cinema modulaire, sans fils à entrées multiples) quelles seraient les fonctionnalités ou qualités attendues et les caractéristiques à éviter"_
 
 Les home-cinémas sont généralement des appareils monobloc (le son spatial est simulé avec un logiciel) et généralement conçu pour être utiliser avec une télévision. Pour ceux qui sont composés de plusieurs unité, ces derniers une fonction spécialisée et sont filaire ou utilise des protocoles de transmissions propriétaires ou inutilisable avec plus de deux appareils.
 

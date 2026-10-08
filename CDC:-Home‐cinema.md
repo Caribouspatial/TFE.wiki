@@ -5,7 +5,7 @@ Mon TFE concerne la création d'un système audio composé d'une base servant d'
 <p align="center">
   <img width="700" alt="Schéma général du système (v1)" src="https://github.com/user-attachments/assets/516dbf24-e263-4cc3-81d6-a1b7c9cd1230" />
   <br />
-  <em>Schéma général du système</em>
+  <em>Schéma provisoire du système</em>
 </p>
 
 # Client

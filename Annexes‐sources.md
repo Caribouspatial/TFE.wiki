@@ -17,3 +17,7 @@ https://en.wikipedia.org/wiki/5.1_surround_sound
 (https://www.pinterest.com/pin/669277194618047521/)
 
 (https://www.pinterest.com/pin/4596556862379735936/)
+
+# IA
+
+### Discutions avec ClaudeAI:

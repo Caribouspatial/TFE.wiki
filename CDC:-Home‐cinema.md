@@ -21,13 +21,33 @@ L'appareil et ses modules doivent pouvoir s'agencer selon un standard de "surrou
 Les modules de haut parleur doivent avoir une capacité de batterie suffisante pour visionner plusieurs long métrage sans recharge.
 
 # Méthodologie et organisation
-### Waterfall
-Pourquoi ne pas faire en scrum:
+
+Je reprendrai uniquement les éléments Scrum qui me permette d'avoir un historique de mes actions et de planifier mes étapes. Ma méthode se rapprochera du waterfall.
+
+Pourquoi ne pas faire en Scrum:
 1) Scrum est une méthodologie d'équipe, je suis seul pour mon TFE.
 2) Scrum met l'emphase sur la communication via des planning poker, encore une fois un planning poker seul est ridicule
 3) Scrum est une bonne méthodologie dans un cadre proffesionnel avec horaire fixe et est peu adapté pour un travail de fin d'étude ou mes horaires vont varié beaucoup plus.
 
-### échéancier
+### Etapes de mon TFE
+
+1) Recherche de technologie, standard et protocole utilisables
+2) Étude et recherche de composants et modules utilisables 
+3) Complétion de l'analyse en deux partie (l'état de l'art et le prototype/MVP qui sera présenté en juin)
+4) POF entre un émetteur et 2 récepteurs avec les technologies choisies
+5) MVP émetteur
+
+    A) Planification: création de schémas et complétion du wiki
+
+    B) Fabrication du MVP: l'émetteur en lui même, puis ajouter un type d'interface et les modules dont ils a besoin (pré-amplification, amplification, convertisseur numérique analogique ou analogique numérique) et recommencer pour chaque port en mutualisant les modules
+
+6) MVP haut-parleur
+
+    A) Planification: création de schémas et complétion du wiki
+
+    B) Fabrication du MVP: fabriquer le haut parleur en filaire (pour l'alimentation et le signal) et tester son fonctionnement, puis rajouter le module de réception et le tester, réitérer la fabrication complète pour chaque haut-parleur
+
+### Échéancier
   - 09/10/26 : Remise du cahier des charges
 
   - 13/10/26 : Présentation et validation du TFE 
@@ -43,8 +63,6 @@ Pourquoi ne pas faire en scrum:
   - 31/05/27 : Dépôt du rapport au secrétariat (présentiel) et sur Moodle et Défense à blanc (sur RDV)
 
  - 18/06/27 : Défense finale devant jury
-
-### Etapes de mon TFE
 
 # Positionnement de la solution
 

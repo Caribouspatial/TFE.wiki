@@ -7,6 +7,10 @@ https://en.wikipedia.org/wiki/5.1_surround_sound
 
 
 ## images
+### CDC:
+   image 1: https://teufelaudio.be/cinebar-ultima-105961000
+
+   image 2: https://www.sony.be/fr/electronics/barres-de-son/ht-s40r
 
 ## inspiration esthétiques
 
@@ -21,3 +25,5 @@ https://www.pinterest.com/pin/4596556862379735936
 # IA
 
 ### Discutions avec ClaudeAI:
+
+1) Correction d'orthographe et mise en page du CDC: https://claude.ai/share/c6b17f11-d564-49b2-88e0-c6fa1982142e

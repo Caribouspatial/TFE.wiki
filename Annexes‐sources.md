@@ -8,9 +8,11 @@ https://en.wikipedia.org/wiki/5.1_surround_sound
 
 ## images
 ### CDC:
-   image 1: https://teufelaudio.be/cinebar-ultima-105961000
+   image 1: https://www.audiosciencereview.com/forum/index.php?threads/5-1-setup-speaker-placement.20556/
 
-   image 2: https://www.sony.be/fr/electronics/barres-de-son/ht-s40r
+   image 2: https://teufelaudio.be/cinebar-ultima-105961000
+
+   image 3: https://www.sony.be/fr/electronics/barres-de-son/ht-s40r
 
 ## inspiration esthétiques
 

@@ -11,7 +11,17 @@ Mon TFE concerne la création d'un système audio composé d'une base servant d'
 # Client
  
 Il s'agit d'Yves Bradfer, ingénieur du son indépendant et professeur à l'Institut des Arts de Diffusion.
- 
+
+Selon mon client, le sans fil analogique ou numérique est peu utilisé dans le cadre professionnel pour la perte de qualité du signal. En revanche dans le cadre d'un particulier, il a l'avantage de pouvoir être placé de manière optimale dans un salon sans câble traversant se dernier.
+
+<p align="center">
+  <img width="700" alt="image de 5.1" src="https://github.com/user-attachments/assets/6b2f1b6f-1f8b-4078-a19c-1a0c27e2cd9f" />
+  <br />
+  <em>Schéma de disposition idéale d'un système 5.1 surround sound
+  <br />
+   source: audiosciencereview.com </em>
+</p>
+
 # Contexte
  
 Ma question d'introduction à mon TFE au client était :

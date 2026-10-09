@@ -53,7 +53,7 @@ Pourquoi ne pas faire en Scrum :
 1. Recherche de technologies, standards et protocoles utilisables.
 2. Étude et recherche de composants et modules utilisables.
 3. Complétion de l'analyse en deux parties (l'état de l'art et le prototype/MVP qui sera présenté en juin).
-4. POF entre un émetteur et 2 récepteurs avec les technologies choisies.
+4. PoC entre un émetteur et 2 récepteurs avec les technologies choisies.
 5. MVP émetteur
    - **A Planification :** création de schémas et complétion du wiki.
    - **B Fabrication du MVP :** l'émetteur en lui-même, puis ajout d'un type d'interface et des modules dont il a besoin (préamplification, amplification, convertisseur numérique-analogique ou analogique-numérique), puis on recommence pour chaque port en mutualisant les modules.

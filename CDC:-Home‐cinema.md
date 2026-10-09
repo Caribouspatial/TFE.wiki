@@ -75,7 +75,7 @@ Pourquoi ne pas faire en Scrum :
  
 # Positionnement de la solution
  
-Les home-cinémas sont généralement soit des appareils monoblocs (le son spatial est simulé par logiciel), généralement conçus pour être utilisés avec une télévision, soit des appareils composés de plusieurs unités. Dans ce dernier cas, les unités ont une fonction spécialisée et sont filaires, ou utilisent des protocoles de transmission propriétaires, ou sont inutilisables avec plus de deux appareils.
+Les home-cinémas sont soit des appareils monoblocs (le son spatial est simulé par logiciel) conçus pour être utilisés avec une télévision, soit des appareils composés de plusieurs unités. Dans ce cas, les unités ont chacune une fonction spécialisée et nécessitant un ou plusieurs câbles, ou utilisent des protocoles de transmission propriétaires, ou sont inutilisables avec plus de deux appareils.
  
 Exemples :
  

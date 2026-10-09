@@ -1,6 +1,9 @@
 # Sources techniques/d'informations
+
+TFE de Thomas Priat:
 https://github.com/Thomas-Preat/tfe-partybox
 
+Wikipedia:
 https://en.wikipedia.org/wiki/5.1_surround_sound
 
 # Sources Graphique

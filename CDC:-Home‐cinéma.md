@@ -1,18 +1,18 @@
 # Description
  
-Mon TFE concerne la création d'un système audio composé d'une base servant d'entrées audio multiples (micro, lecteurs en tout genre, iPod, Bluetooth, TV, etc.), faisant aussi office d'émetteur radio (dans une bande limitée au modules haut-parleur) et de station de charge pour les modules de haut-parleur.
+Mon TFE concerne la création d'un système audio composé d'une base destinée à servir d'entrée à des appareils ou systèmes audios multiples (micro, lecteurs en tout genre, iPod, Bluetooth, TV, etc.), mais qui pourrait également faire office d'émetteur radio (dans une bande limitée destinée aux modules haut-parleur) et qui aurait une fonction de station de charge pour les modules de haut-parleur.
  
 <p align="center">
-  <img width="700" alt="Schéma général du système (v1)" src="https://github.com/user-attachments/assets/516dbf24-e263-4cc3-81d6-a1b7c9cd1230" />
+  <img width="700" alt="Schéma général du système" src="https://github.com/user-attachments/assets/516dbf24-e263-4cc3-81d6-a1b7c9cd1230" />
   <br />
   <em>Schéma provisoire du système</em>
 </p>
 
 # Client
  
-Il s'agit d'Yves Bradfer, ingénieur du son indépendant et professeur à l'Institut des Arts de Diffusion.
+Il s'agit de Monsieur Yves Bradfer, ingénieur du son indépendant et professeur à l'Institut des Arts de Diffusion à Louvain-La-Neuve.
 
-Selon mon client, le sans fil analogique ou numérique est peu utilisé dans le cadre professionnel pour la perte de qualité du signal. En revanche dans le cadre d'un particulier, il a l'avantage de pouvoir être placé de manière optimale dans un salon sans câble traversant se dernier.
+Selon mon client, le sans fil analogique ou numérique est peu utilisé dans le milieu professionnel où la perte de qualité du signal peu nuire aux exigences de leurs métiers. En revanche dans le cadre d'un particulier, il présente l'avantage de pouvoir être placé de manière optimale dans un salon ou une autre pièce sans câbles traversant la pièce.
 
 <p align="center">
   <img width="500" alt="image de 5.1" src="https://github.com/user-attachments/assets/7f94f42c-9aeb-496d-8040-137362f28a5c" />
@@ -30,36 +30,38 @@ _« Si vous deviez installer chez vous ou chez un client un appareil de ce type 
  
 # Besoins
  
-Un appareil capable d'accepter en entrée un grand nombre d'appareils différents, comme un micro, un iPod, une platine vinyle ou une TV. Cet appareil doit pouvoir retransmettre sans fil l'audio reçu en entrée.
+Un dispositif capable d'accepter en entrée un grand nombre d'appareils différents, comme un micro, un iPod, une platine vinyle, une TV ou un GSM. Cet appareil doit pouvoir retransmettre qualitativement et sans-fil l'audio reçu en entrée.
  
 # Contraintes
  
-L'appareil et ses modules doivent pouvoir s'agencer selon un standard « surround sound » d'au minimum 5.1, soit un haut-parleur centre, gauche, droite, arrière gauche, arrière droite et une basse/subwoofer (le .1). Ils doivent offrir la meilleure qualité audio finale possible.
+L'appareil et ses modules doivent pouvoir s'agencer selon un standard surround sound 5.1 au minimum, soit un haut-parleur centre, gauche, droite, arrière gauche, arrière droite et une basse/subwoofer (le .1). L'ensemble doit offrir la meilleure qualité audio finale possible.
  
 Les modules de haut-parleur doivent avoir une capacité de batterie suffisante pour visionner plusieurs longs métrages sans recharge.
  
 # Méthodologie et organisation
- 
-Je reprendrai uniquement les éléments Scrum qui me permettent d'avoir un historique de mes actions et de planifier mes étapes. Ma méthode se rapprochera du waterfall.
+
+Je compte délivrer deux aspect de mon TFE, une partie théorique à "l'état de l'art" de ma solution de TFE et le prototype physique comprenant des compromis du à mes moyens et le temps impartit.
+
+J'ai choisis de reprendre uniquement les éléments Scrum qui me permettent d'avoir un historique de mes actions et de planifier mes étapes. Ma méthode se rapprochera du waterfall.
  
 Pourquoi ne pas faire en Scrum :
  
-1. Scrum est une méthodologie d'équipe, je suis seul pour mon TFE.
-2. Scrum met l'emphase sur la communication via des planning poker, un planning poker n'a pas d'intérêt.
-3. Scrum est une bonne méthodologie dans un cadre professionnel avec horaires fixes, mais il est peu adapté à un travail de fin d'études où mes horaires vont beaucoup plus varier.
+1. Scrum est une méthodologie d'équipe lors que je suis seul pour mon TFE.
+2. Scrum met l'emphase sur la communication via des "planning poker", un "planning poker" n'a pas d'intérêt.
+3. Scrum est une bonne méthodologie dans un cadre professionnel avec séquence de travail fixes et prévisible, mais il est peu adapté à un travail de fin d'études où mes plages de disponibilité sur le projet vont beaucoup plus varier.
 
 ## Étapes de mon TFE
  
 1. Recherche de technologies, standards et protocoles utilisables.
 2. Étude et recherche de composants et modules utilisables.
-3. Complétion de l'analyse en deux parties (l'état de l'art et le prototype/MVP qui sera présenté en juin).
+3. Finition de l'analyse en deux parties (l'état de l'art et le prototype/MVP a présenté en juin).
 4. PoC entre un émetteur et 2 récepteurs avec les technologies choisies.
 5. MVP émetteur
    - **A Planification :** création de schémas et complétion du wiki.
-   - **B Fabrication du MVP :** l'émetteur en lui-même, puis ajout d'un type d'interface et des modules dont il a besoin (préamplification, amplification, convertisseur numérique-analogique ou analogique-numérique), puis on recommence pour chaque port en mutualisant les modules.
+   - **B Fabrication du MVP :** l'émetteur en lui-même, ajout d'un premier type d'interface et des modules dont il a besoin (préamplification, amplification, convertisseur numérique-analogique ou analogique-numérique, etc...), ensuite répétition du mode opératoire pour chaque port en mutualisant les modules si possible.
 6. MVP haut-parleur
    - **A Planification :** création de schémas et complétion du wiki.
-   - **B Fabrication du MVP :** fabriquer le haut-parleur en filaire (pour l'alimentation et le signal) et tester son fonctionnement, puis rajouter le module de réception radio et le tester, puis réitérer la fabrication complète pour chaque haut-parleur.
+   - **B Fabrication du MVP :** fabriquer le haut-parleur en filaire (pour l'alimentation et le signal) et tester son fonctionnement, ensuite rajouter le module de réception radio, le tester et enfin réitérer la fabrication complète pour chaque haut-parleur.
 ## Échéancier
  
 | Date | Événement |
@@ -75,7 +77,7 @@ Pourquoi ne pas faire en Scrum :
  
 # Positionnement de la solution
  
-Les home-cinémas sont soit des appareils monoblocs (le son spatial est simulé par logiciel) conçus pour être utilisés avec une télévision, soit des appareils composés de plusieurs unités. Dans ce cas, les unités ont chacune une fonction spécialisée et nécessitant un ou plusieurs câbles, ou utilisent des protocoles de transmission propriétaires, ou sont inutilisables avec plus de deux appareils.
+Les home-cinémas sont le plus souvent soit des appareils monoblocs (le son spatial est simulé par logiciel) conçus pour être utilisés avec une télévision, soit des appareils composés de plusieurs unités. Dans ce cas, les unités ont chacune une fonction spécialisée et nécessitant un ou plusieurs câbles, ou utilisent des protocoles de transmission propriétaires, ou encore utilisent des protocoles sont inutilisables avec plus de deux appareils.
  
 Exemples :
  
